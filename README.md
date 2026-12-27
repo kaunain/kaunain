@@ -1,86 +1,56 @@
-# Hi 👋 I'm Kaunain Ahmad
-Senior Full Stack Engineer | Java • Spring Boot • Angular • React • Next.js • Astro
+# Hi, I'm Kaunain Ahmad
+
+**AI-Native Senior Full Stack Engineer (15+ Years)** · `Java` · `Spring Boot` · `Angular` · `Microservices` · `PostgreSQL` · `Docker` · `AIDLC`
+
+Remote-ready for **EU & US engineering teams** (`IST • UTC+5:30`) — combining deep enterprise architecture across **European Reinsurance (Solvency II)** and **US Healthcare Insurance** with **AI-native software delivery** (`Claude Code`, `GitHub Copilot`, `Google Antigravity`).
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a **Senior Full Stack Engineer** with **15+ years of experience** specializing in building and maintaining mission-critical enterprise applications. 
-
-My core expertise lies in **Java, Spring Boot, Microservices, and REST APIs**, with deep domain knowledge in the **Healthcare Insurance** sector.
-
-I have extensive hands-on experience in production support, including debugging, performance tuning (`OutOfMemoryError` analysis, SQL optimization), and ensuring system stability. 
-
-I'm currently expanding my frontend skills with **Angular** and leveraging AI tools like GitHub Copilot to enhance development productivity.
-
----
-
-## 🛠️ Tech Stack
-
-<p align="left">
-  <strong>Frontend:</strong><br>
-  <a href="https://angular.io" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="angular" width="40" height="40"/></a>&nbsp;
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>&nbsp;
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/></a>&nbsp;
-  <a href="https://astro.build/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/astro/astro-original.svg" alt="astro" width="40" height="40"/></a>&nbsp;
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>&nbsp;
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>&nbsp;
-</p>
-
-<p align="left">
-  <strong>Backend:</strong><br>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" alt="java" width="40" height="40"/></a>&nbsp;
-  <a href="https://spring.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="spring" width="40" height="40"/></a>&nbsp;
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>&nbsp;
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" width="40" height="40"/></a>&nbsp;
-</p>
-
-<p align="left">
-  <strong>Databases:</strong><br>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a>&nbsp;
-  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/></a>&nbsp;
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>&nbsp;
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>&nbsp;
-</p>
-
-<p align="left">
-  <strong>Cloud & DevOps:</strong><br>
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a>&nbsp;
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>&nbsp;
-  <a href="https://kubernetes.io" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain-wordmark.svg" alt="kubernetes" width="40" height="40"/></a>&nbsp;
-  <a href="https://www.cloudflare.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original-wordmark.svg" alt="cloudflare" width="40" height="40"/></a>&nbsp;
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="git" width="40" height="40"/></a>&nbsp;
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>&nbsp;
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="shell" width="40" height="40"/></a>&nbsp;
-</p>
+- **Enterprise Full Stack Depth (15+ Yrs):** Designing resilient `Java`, `Spring Boot`, `Hibernate`, `Angular`, `TypeScript`, and `PostgreSQL` platforms with strict SLA, LTS security, and CVE hardening discipline.
+- **AI-Native Engineering & AIDLC:** Building custom **AI Agents, Skills, Slash Commands, and token-optimized AIDLC workflows** across AI CLI tools (`Claude Code`, `GitHub Copilot`, `Google Antigravity`) for faster spec-to-code delivery, refactoring, and automated test coverage.
+- **Measured Production Impact:**
+  - **Reinsurance (Solvency II):** Integrated 3rd-party catastrophic perils simulation APIs, cut API calls **50% (20 → 10)** via treaty deduplication, saved **50% simulation cost** via child simulations, and eliminated timeouts via `>100 KB` payload chunking.
+  - **US Healthcare Claims:** Architected Dental, Health & HCSA auto-adjudication services, business-configurable JS dynamic rules engine, automated EOB/disbursement batch jobs, and JVM/SQL performance tuning.
+  - **High-Concurrency Media:** Scaled nationwide live examination results & education portals at Jagran New Media with AWS/GCP, Redis caching, and microservices.
 
 ---
 
-## ⭐ Featured Projects
- 
-### 📌 [kaunain/fincz-track](https://github.com/kaunain/fincz-track)
-> **Open-Source Wealth & Investment Tracking Platform**  
-An enterprise-grade financial management platform engineered for long-term portfolio analysis and stock performance tracking.  
-> **Tech:** Java, Spring Boot, Microservices, PostgreSQL, Next.js / React
+## Core Tech & AI-Native Stack
+
+**Backend & Architecture:** `Java (8–21)` · `Spring Boot` · `Spring Security` · `Spring Batch` · `Hibernate/JPA` · `Microservices` · `REST APIs` · `OAuth2 / JWT`  
+**Frontend & Web:** `Angular` · `TypeScript` · `React` · `Next.js` · `Astro` · `Tailwind CSS`  
+**Data, Messaging & Infra:** `PostgreSQL` · `Oracle` · `MySQL` · `Redis` · `Kafka` · `Docker` · `AWS` · `GCP` · `Cloudflare` · `Linux`  
+**AI-Native Delivery:** `Claude Code` · `GitHub Copilot` · `Google Antigravity` · `Custom AI Agents & Skills` · `Slash Commands` · `Token Optimization` · `AI CLI & AIDLC Workflows`
 
 ---
 
-### 📌 [kaunain/fincz-expense-tracker](https://github.com/kaunain/fincz-expense-tracker)
-> **FinCZ Expense Tracker (Live Tool)**  
-A lightweight, fast, and feature-packed personal finance and expense management tool built to deliver intuitive UI and seamless financial analytics.  
-> **Tech:** Angular, RxJS, Reactive Forms, LocalStorage API, Cloudflare
+## Featured Projects & Case Studies
+
+### [kaunain/aidlc-agent-skills](https://github.com/kaunain/aidlc-agent-skills) — *AIDLC Workflows & Token Optimization Toolkit*
+Open-source AI-Native engineering toolkit (custom Agents, Skills, Slash Commands & 40–60% token-budget optimization) for `Claude Code`, `GitHub Copilot`, and `Google Antigravity` — [Read Case Study](https://kaunain.fincz.com/projects/aidlc-token-optimization/).  
+`AI Agents` · `AIDLC` · `Claude Code` · `GitHub Copilot` · `Java` · `Spring Boot`
+
+### [kaunain/fincz-track](https://github.com/kaunain/fincz-track) — *Open-Source Wealth & Investment Platform*
+Cloud-native microservices architecture for long-term portfolio analytics across Stocks, Mutual Funds, ETFs, and NPS.  
+`Java` · `Spring Boot` · `Microservices` · `PostgreSQL` · `Docker` · `React`
+
+### [Enterprise Reinsurance & Solvency II (Case Study)](https://kaunain.fincz.com/projects/reinsurance-solvency/)
+NDA-safe architectural breakdown of 3rd-party simulation API optimization (50% fewer calls, 50% cost savings), `>100 KB` chunking, and Java/Spring Boot LTS security upgrades.  
+`Java` · `Spring Boot` · `Angular` · `TypeScript` · `PostgreSQL` · `Docker`
+
+### [kaunain/fincz-expense-tracker](https://github.com/kaunain/fincz-expense-tracker) — *FinCZ Expense Tracker*
+Fast, lightweight personal finance and expense analytics app deployed on Cloudflare.  
+`Angular` · `RxJS` · `TypeScript` · `Cloudflare`
+
+### [kaunain/gmail-smart-cleaner](https://github.com/kaunain/gmail-smart-cleaner) — *Automated Inbox Utility*
+API-driven automation utility to filter, categorize, and clean bloated email storage efficiently.  
+`Java` · `REST APIs` · `OAuth2`
 
 ---
 
-### 📌 [kaunain/gmail-smart-cleaner](https://github.com/kaunain/gmail-smart-cleaner)
-> **Automated Email Management Utility**  
-A smart automation utility designed to analyze, filter, and clean up bloated inbox storage efficiently using API integrations.  
-> **Tech:** Java, REST APIs, OAuth2, Automation Utilities
-
----
-
-### 📈 GitHub Stats
+## GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaunain" alt="Kaunain's GitHub Activity Graph"/>
@@ -90,28 +60,17 @@ A smart automation utility designed to analyze, filter, and clean up bloated inb
 
 ---
 
-## 🌱 Interests & Learning
-
-I'm interested in opportunities involving:
-
-- **Roles:** Senior Full Stack/Backend Engineer, Technical Leadership
-- **Domains:** FinTech, Healthcare Insurance
-- **Technologies:** Advanced Microservices, Kubernetes, System Design
-- **Methodologies:** AI-assisted Software Development, Modern Architecture
-
----
-
-## 📫 Connect With Me
+## Connect
 
 <p align="left">
+  <a href="https://kaunain.fincz.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-004DB2?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://kaunain.fincz.com/kaunain-cv.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/1--Page%20CV%20(PDF)-1E293B?style=for-the-badge&logo=readthedocs&logoColor=white" alt="1-Page CV PDF">
+  </a>
   <a href="https://www.linkedin.com/in/kaunain-ahmad/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://kaunain.fincz.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="https://fincz.com" target="_blank">
-    <img src="https://img.shields.io/badge/Blog-FF6600?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog">
   </a>
   <a href="mailto:kau9.ahmad@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
